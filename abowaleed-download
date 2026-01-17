@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحميل بيباس AboWaleed🔥</title>
+
+<style>
+body{
+  font-family: Tahoma, Arial;
+  background:#f1f2f6;
+  margin:0;
+}
+header{
+  background:#1e272e;
+  color:#fff;
+  padding:20px;
+  text-align:center;
+}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+.search-box{
+  margin-bottom:20px;
+  text-align:center;
+}
+.search-box input{
+  width:70%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+.apps{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+  gap:20px;
+}
+.app{
+  background:#fff;
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 6px 15px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.app:hover{
+  transform:translateY(-5px);
+}
+.app img{
+  width:80px;
+  height:80px;
+  border-radius:20px;
+}
+.app h3{
+  margin:10px 0 5px;
+}
+.app p{
+  font-size:14px;
+  color:#555;
+}
+.download-btn{
+  background:#00a8ff;
+  color:#fff;
+  padding:10px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  display:inline-block;
+  margin-top:10px;
+  cursor:pointer;
+}
+.download-btn:hover{
+  background:#0097e6;
+}
+
+/* نافذة التحميل */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+  justify-content:center;
+  align-items:center;
+}
+.modal-content{
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  width:90%;
+  max-width:350px;
+  text-align:center;
+}
+.progress{
+  width:100%;
+  background:#eee;
+  border-radius:8px;
+  overflow:hidden;
+  margin-top:15px;
+}
+.progress-bar{
+  width:0;
+  height:15px;
+  background:#4cd137;
+}
+footer{
+  margin-top:30px;
+  background:#1e272e;
+  color:#fff;
+  padding:15px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>تحميل بيباس AboWaleed🔥</h1>
+<p>أفضل ملفات البايباس والأدوات الحصرية</p>
+</header>
+
+<div class="container">
+
+<div class="search-box">
+<input type="text" id="search" placeholder="🔍 ابحث عن ملف..." onkeyup="searchApps()">
+</div>
+
+<div class="apps" id="apps">
+
+<div class="app" data-name="bypass">
+<img src="https://via.placeholder.com/80">
+<h3>Bypass 🔥</h3>
+<p>أقوى بايباس متوفر</p>
+<div class="download-btn" onclick="startDownload('https://caythue.xyz/Download/AVSC%20(PASS%20123456).zip')">تحميل</div>
+</div>
+
+<div class="app" data-name="hack">
+<img src="https://via.placeholder.com/80">
+<h3>Hack Free</h3>
+<p>أداة مجانية قوية</p>
+<div class="download-btn" onclick="startDownload('https://biianhlong.io.vn/update/software/FREEHAX.rar')">تحميل</div>
+</div>
+
+</div>
+</div>
+
+<!-- نافذة التحميل -->
+<div class="modal" id="modal">
+<div class="modal-content">
+<h3>⏳ جاري التحضير للتحميل</h3>
+<p id="counter">التحميل بعد 5 ثوانٍ</p>
+<div class="progress">
+<div class="progress-bar" id="bar"></div>
+</div>
+</div>
+</div>
+
+<footer>
+© 2026 AboWaleed – Top 1
+</footer>
+
+<script>
+let realLink = "";
+
+function startDownload(link){
+  realLink = link;
+  document.getElementById("modal").style.display="flex";
+  let time = 5;
+  let bar = document.getElementById("bar");
+  let counter = document.getElementById("counter");
+  let width = 0;
+
+  let timer = setInterval(()=>{
+    time--;
+    width += 20;
+    bar.style.width = width + "%";
+    counter.innerText = "التحميل بعد " + time + " ثوانٍ";
+
+    if(time <= 0){
+      clearInterval(timer);
+      window.location.href = realLink;
+    }
+  },1000);
+}
+
+function searchApps(){
+  let input = document.getElementById("search").value.toLowerCase();
+  let apps = document.querySelectorAll(".app");
+  apps.forEach(app=>{
+    let name = app.getAttribute("data-name");
+    app.style.display = name.includes(input) ? "block" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
